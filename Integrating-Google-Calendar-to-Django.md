@@ -8,6 +8,7 @@ When requesting data, the application must add one or more scopes to its request
 ### Builds, Services and Methods
 Then, you need to create a service object using the build() function based on the methods specific to the API. This service shall allow you to call a method from its collection. Here, we will try to call the insert method of Google Calendar API to add an event to a user's calendar
 
+The code below is a snippet from an example by [pasql](https://stackoverflow.com/questions/37754999/google-calendar-integration-with-django) in StackOverflow.
 ```
 import os
 from datetime import timedelta
