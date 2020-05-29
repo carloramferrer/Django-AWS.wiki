@@ -1,0 +1,1 @@
+This documents creating a web application using Django web framework.
