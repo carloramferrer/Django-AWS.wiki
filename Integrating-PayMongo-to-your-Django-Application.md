@@ -1,5 +1,5 @@
 # Add a PayMongo Credit Card Payment Gateway
-To integrate a PayMongo payment form, you need to setup an account first and take note of your public and private keys. You will need this as authenticators when making your API calls.
+To integrate a PayMongo payment form, you need to setup an account first and take note of your public and private keys. You will need this for simple authentication when making your API calls.
 
 ## Django Methods
 Initialize your public and private keys in your environment settings:
@@ -17,7 +17,7 @@ def PaymentIntent(amount):
     headers = {
         'accept': "application/json",
         'content-type': "application/json",
-        'authorization': "Basic c2tfdGVzdF9raFFUVW_____"
+        'authorization': "Basic ____"
         }
 
     response = requests.request("POST", url, data=payload, headers=headers)
@@ -35,7 +35,7 @@ def PaymentMethod(cardnum, exp_month, exp_year, cvc):
     headers = {
         'accept': "application/json",
         'content-type': "application/json",
-        'authorization': "Basic cGtfdGVzdF9pQzZ1dWprWn___"
+        'authorization': "Basic ___"
         }
 
     response = requests.request("POST", url, data=payload, headers=headers)
@@ -51,7 +51,7 @@ def AttachPaymentMethod(pi, pm):
     headers = {
         'accept': "application/json",
         'content-type': "application/json",
-        'authorization': "Basic c2tfdGVzdF9raFFUVW5IcVA3___"
+        'authorization': "Basic ___"
         }
 
     response = requests.request("POST", url, data=payload, headers=headers)
