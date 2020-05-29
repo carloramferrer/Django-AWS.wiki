@@ -10,7 +10,7 @@ Then, you need to create a service object using the build() function based on th
 
 The code below is a snippet from an example by [pasql](https://stackoverflow.com/questions/37754999/google-calendar-integration-with-django) in StackOverflow.
 
-Another tutorial by [Indian Pythonista in Youtube](https://www.youtube.com/watch?v=j1mh0or2CX8) also demonstrates a more detailed process.
+Another tutorial by [Indian Pythonista](https://www.youtube.com/watch?v=j1mh0or2CX8) in Youtube also demonstrates a more detailed process.
 ```
 import os
 from datetime import timedelta
