@@ -1,1 +1,1 @@
-Welcome to the Django-AWS-Deployment wiki!
+Welcome to the Django-AWS Deployment wiki!
