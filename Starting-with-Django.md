@@ -10,7 +10,7 @@ env/Scripts/activate
 ```
 2. Create your Django Project
 ```
-python -m pip install django=2.1.5
+python -m pip install django==2.1.5
 django-admin.py startproject <project name>
 ```
 3. Create your database and administrator
@@ -138,7 +138,7 @@ from django.conf.urls.static import static
 from django.urls import path, include
 urlpatterns = [
 ..
-path('', include('merchants.urls')),
+path('', include('<app name>.urls')),
 path('', include('django.contrib.auth.urls')),
 ..
 ]
